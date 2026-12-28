@@ -12,6 +12,10 @@ when the next toolhead takes over.
   <img src="docs/time-machine.webp" width="31%" alt="Time machine with a layer selected for inspection" />
 </p>
 
+<p align="center">
+  <a href="https://buymeacoffee.com/gorebar"><img src="docs/buy-me-a-coffee.svg" width="216" alt="Buy me a coffee" /></a>
+</p>
+
 ## Try it in a minute
 
 Install the signed APK on a phone with **Android 9 or later and OpenGL ES 3.0**. Pick **Try the demo**
