@@ -5,7 +5,9 @@
 ## Primera conexión
 
 Descarga el APK de [Releases](https://github.com/Gorebar/Snapmaker-U1-Twin-Android/releases).
-Necesitas Android 9 o posterior y OpenGL ES 3.0. El idioma sigue al sistema.
+Necesitas Android 9 o posterior y OpenGL ES 3.0. En Android 13 o posterior, ve a
+**Ajustes → Aplicaciones → U1 Twin → Idioma** y elige español, inglés o el idioma del sistema.
+En versiones anteriores se usa el idioma del móvil, con inglés como opción predeterminada.
 
 Pulsa **Probar la demo** para explorar tres piezas sin impresora. Para usar la U1, conecta el móvil a la misma red,
 concede el permiso de red local si aparece y pulsa **Buscar en la red**. Si no la encuentra, escribe la IP de la

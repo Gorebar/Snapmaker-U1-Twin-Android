@@ -2,6 +2,11 @@
 
 [Overview](../README.md) · [Español](GUIA.md) · [Install and update](RELEASES.md)
 
+## Language
+
+On Android 13 or later, open **Settings → Apps → U1 Twin → Language** to choose English, Spanish
+or the system default. Earlier versions follow the phone language and fall back to English.
+
 ## Connect
 
 **Try the demo** runs a simulated three-piece print. For a real printer, use **Change printer**,

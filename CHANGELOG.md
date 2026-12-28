@@ -3,11 +3,13 @@
 Changes are grouped by user-visible effect. Pre-release builds use a numbered beta suffix.
 [Planned work](ROADMAP.md) is tracked separately.
 
-## Unreleased
+## [0.1.0-beta.2](https://github.com/Gorebar/Snapmaker-U1-Twin-Android/releases/tag/v0.1.0-beta.2) · 2026-12-28
 
-No changes since beta 1.
+- Choose English or Spanish in Android app settings on Android 13 and later.
+- New APK signing certificate (version code 2). The private beta 1 was withdrawn.
+  [Clean installation and certificate verification](docs/RELEASES.md).
 
-## [0.1.0-beta.1](https://github.com/Gorebar/Snapmaker-U1-Twin-Android/releases/tag/v0.1.0-beta.1) · 2026-12-28
+## 0.1.0-beta.1 · 2026-12-28 · Withdrawn
 
 First signed Android build. Package `com.gorebar.u1twin`, version code 1.
 
